@@ -1,0 +1,7 @@
+Application form
+Company name: Northwind Logistics Ltd
+Registered address: 18 Harbour Street, Cork
+Licence number: IE-44821
+Annual revenue: EUR 2,400,000
+Application date: 12 March 2024
+Contact name: Aoife Brennan

@@ -1,0 +1,15 @@
+node_modules
+dist
+.env
+.env.local
+coverage
+.tmp
+uploads
+data/*.db
+data/*.db-*
+data/uploads/*
+!data/uploads/.gitkeep
+data/analysis-request.json
+data/analysis-result.json
+data/analysis-headers.txt
+data/upload-result.json
